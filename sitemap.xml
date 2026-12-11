@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lol8jiao.pinzhuozhuo.fun/</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://lol8jiao.pinzhuozhuo.fun/og-cover.png</image:loc>
+      <image:title>八角笼助手 · LOL 八角笼非官方玩家信誉社区与房主助手</image:title>
+      <image:caption>八角笼助手支持标记黑名单、违规玩家进房提醒、自动踢出、上麦检测、自动开局、秒退计次、自动寻房、语音播报与违规出装监测</image:caption>
+    </image:image>
   </url>
 </urlset>
