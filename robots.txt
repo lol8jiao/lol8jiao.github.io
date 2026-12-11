@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lol8jiao.pinzhuozhuo.fun/sitemap.xml
